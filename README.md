@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="XiN74: software as a present for all">
+  <img src="assets/banner.svg" width="100%" alt="XiN74: soft solutions for all">
 </p>
 
 <p align="center"><b>Programs that anyone can use, with big buttons, and nothing that changes by itself.</b><br>
 For novices, for older people, for hands that tremble: for everyone.</p>
 
 <p align="center">
-  <img src="assets/present.svg" width="100%" alt="Big buttons, nothing moves by itself, nothing lost, a present for all">
+  <img src="assets/present.svg" width="100%" alt="Big buttons, nothing moves by itself, nothing lost, a gift for all">
 </p>
 
 ## 📔 XiNJournal: a journal on the desktop
