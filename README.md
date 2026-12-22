@@ -6,7 +6,7 @@
 For novices, for older people, for hands that tremble: for everyone.</p>
 
 <p align="center">
-  <img src="assets/present.svg" width="100%" alt="Big buttons, nothing moves by itself, nothing lost, a gift for all">
+  <img src="assets/present.svg" width="100%" alt="Big buttons, nothing moves by itself, nothing lost, soft solutions for all">
 </p>
 
 ## 📔 XiNJournal: a journal on the desktop
